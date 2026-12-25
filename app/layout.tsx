@@ -12,13 +12,13 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-   metadataBase: new URL("https://www.annoormodelmission.com/"),
+   metadataBase: new URL(instituteInfo.websiteURL),
   title: `${instituteInfo.name} | Educational Institute in ${instituteInfo.location}`,
   description: `${instituteInfo?.name} is one of the top educational institutes in ${instituteInfo.location}, known for its commitment to quality education, discipline, and student growth.`,
 
  keywords: [
   `${instituteInfo.name}`,
-  `${instituteInfo.name} Satmile`,
+  `${instituteInfo.name} Deur Hat`,
   `${instituteInfo.name} Cooch Behar`,
   "Educational Institute in Satmile",
   "Mission School in Cooch Behar"
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${instituteInfo.name} | Mission in ${instituteInfo.location}`,
     description: `${instituteInfo.name} is one of the top institute in ${instituteInfo.location}, West Bengal.`,
-     url: `https://www.annoormodelmission.com/`,
+     url: instituteInfo.websiteURL,
     type: "website",
     images: [
       {
