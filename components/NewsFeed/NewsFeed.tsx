@@ -96,21 +96,30 @@ export const NewsFeed=async()=>{
     // const newsFeed=await res.json();
 
      const baseUrl = process.env.NEXTAUTH_URL||"http://localhost:3000";
-    let newsFeed=[]
+    let newsFeed: NewsDTO[] = [];
+    let loadError: string | null = null;
     try {
-  const res = await fetch(`${baseUrl}/api/notice`, { cache: "no-store" });
+      const res = await fetch(`${baseUrl}/api/notice`, { cache: "no-store" });
 
-  if (!res.ok) {
-    return <div>Failed to load notices.</div>;
-  }
-  newsFeed = await res.json();
-  if (!Array.isArray(newsFeed)) {
-    return <div>No notices found.</div>;
-  }
-} catch (error) {
-  console.log("error", error);
-  return <div>Something went wrong!</div>;
-}
+      if (!res.ok) {
+        loadError = "Failed to load notices.";
+      } else {
+        const responseData = await res.json();
+        if (!Array.isArray(responseData)) {
+          loadError = "No notices found.";
+        } else {
+          newsFeed = responseData;
+        }
+      }
+    } catch (error) {
+      console.log("error", error);
+      loadError = "Something went wrong!";
+    }
+
+    if (loadError) {
+      return <div>{loadError}</div>;
+    }
+
 if(newsFeed.length===0){
     return null;
   }

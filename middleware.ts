@@ -9,5 +9,5 @@ export default withAuth({
 });
 
 export const config = {
-  matcher: ['/student','/teacher', '/stuff'], // protect this route
+  matcher: ['/stuff'], // protect this route
 };
