@@ -1,0 +1,51 @@
+{
+  "name": "aqsa_academy_excellence",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.894.0",
+    "@aws-sdk/s3-request-presigner": "^3.894.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "@tanstack/react-query": "^5.90.21",
+    "axios": "^1.11.0",
+    "bcryptjs": "^3.0.2",
+    "formidable": "^3.5.4",
+    "html2pdf.js": "^0.14.0",
+    "install": "^0.13.0",
+    "lucide-react": "^0.536.0",
+    "mongoose": "^8.16.5",
+    "next": "^16.0.7",
+    "next-auth": "^4.24.11",
+    "npm": "^11.4.2",
+    "number-to-words": "^1.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.5.0",
+    "react-to-pdf": "^3.0.0",
+    "react-to-print": "^3.2.0",
+    "web-push": "^3.6.7",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/bcrypt": "^6.0.0",
+    "@types/formidable": "^3.4.5",
+    "@types/leaflet": "^1.9.20",
+    "@types/node": "^20.19.21",
+    "@types/number-to-words": "^1.2.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/web-push": "^3.6.4",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,32 @@
+
+.marksheet_class_table{
+    border-collapse: collapse;
+}
+.marksheet_class_table tr td{
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.65rem;
+    padding: 1px 4px;
+}
+.marksheet_class_table th{
+    font-size: 0.65rem;
+    padding: 1px 4px;
+}
+
+.term-table tr td{
+    border: 2px solid black;
+    text-align: center;
+     font-size: 0.7rem;
+     padding: 2px 4px;
+}
+.marks-header{
+    font-size: 0.7rem !important;
+    background: none;
+}
+
+
+
+ 
+
+
+
